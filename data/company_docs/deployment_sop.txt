@@ -1,0 +1,8 @@
+Standard deployment validation process:
+
+1. Validate environment variables
+2. Restart dependent services
+3. Verify token synchronization
+4. Run smoke tests
+5. Monitor logs for errors
+6. Confirm authentication service health

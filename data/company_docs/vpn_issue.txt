@@ -1,0 +1,8 @@
+VPN authentication failures after deployment are commonly caused by expired OAuth tokens, incorrect gateway configuration, or failed token synchronization.
+
+Recommended troubleshooting:
+1. Restart authentication gateway
+2. Validate deployment environment variables
+3. Verify OAuth token expiration settings
+4. Review authentication service logs
+5. Re-sync VPN authentication services

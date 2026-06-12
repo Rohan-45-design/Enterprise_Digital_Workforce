@@ -1,0 +1,8 @@
+Database connection refused errors may occur due to incorrect credentials, firewall restrictions, service downtime, or network misconfiguration.
+
+Recommended troubleshooting:
+1. Verify database credentials
+2. Check firewall rules
+3. Restart database service
+4. Validate network connectivity
+5. Review database logs

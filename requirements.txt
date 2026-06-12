@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+google-genai
+chromadb
+sentence-transformers
+numpy
+requests
+httpx
+google-adk
+scikit-learn

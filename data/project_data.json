@@ -1,0 +1,90 @@
+{
+  "project_name": "Enterprise Digital Workforce",
+
+  "project_manager": "Rohan Roy Chowdhury",
+
+  "sprint_number": 5,
+
+  "project_status": "At Risk",
+
+  "total_tasks": 120,
+
+  "completed_tasks": 72,
+
+  "pending_tasks": 28,
+
+  "blocked_tasks": 20,
+
+  "team_capacity": 8,
+
+  "active_developers": 6,
+
+  "estimated_completion_days": 18,
+
+  "modules": [
+    {
+      "name": "VPN",
+      "status": "Blocked",
+      "blocked_tasks": 4,
+      "owner_team": "Infrastructure Team",
+      "priority": "Critical"
+    },
+    {
+      "name": "Deployment",
+      "status": "In Progress",
+      "blocked_tasks": 8,
+      "owner_team": "DevOps Team",
+      "priority": "High"
+    },
+    {
+      "name": "Authentication",
+      "status": "Blocked",
+      "blocked_tasks": 6,
+      "owner_team": "Security Team",
+      "priority": "Critical"
+    },
+    {
+      "name": "Knowledge Agent",
+      "status": "Completed",
+      "blocked_tasks": 0,
+      "owner_team": "AI Team",
+      "priority": "Medium"
+    },
+    {
+      "name": "Workflow Agent",
+      "status": "Completed",
+      "blocked_tasks": 0,
+      "owner_team": "AI Team",
+      "priority": "Medium"
+    },
+    {
+      "name": "Predictive Analytics",
+      "status": "Not Started",
+      "blocked_tasks": 2,
+      "owner_team": "Data Science Team",
+      "priority": "High"
+    }
+  ],
+
+  "risks": [
+    {
+      "risk": "VPN authentication failures",
+      "impact": "High"
+    },
+    {
+      "risk": "Deployment rollback delay",
+      "impact": "Medium"
+    }
+  ],
+
+  "dependencies": [
+    {
+      "module": "Predictive Analytics",
+      "depends_on": "Authentication"
+    },
+    {
+      "module": "Workflow Agent",
+      "depends_on": "Knowledge Agent"
+    }
+  ]
+}

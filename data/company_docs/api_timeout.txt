@@ -1,0 +1,8 @@
+API timeout incidents during peak traffic are often related to insufficient connection pooling, backend latency spikes, or overloaded database services.
+
+Recommended actions:
+1. Increase API connection pool size
+2. Restart API gateway
+3. Monitor backend response times
+4. Enable request caching
+5. Scale backend services
